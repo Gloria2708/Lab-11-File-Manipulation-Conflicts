@@ -3,7 +3,7 @@ import java.util.List;
 /**
  * Class that represents a readme file.
  *
- * @author Zoe <zmoser@mtu.edu>
+ * @author Dasker <dtmasker@mtu.edu>
  */
 public class Readme {
     
