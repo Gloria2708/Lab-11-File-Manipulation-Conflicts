@@ -35,10 +35,8 @@ public class Problem1 {
         return lines;
     }
 
-
-
     public static void main(String[] args) throws FileNotFoundException {
-        ReadMe readme = new ReadMe();
+        Readme readme = new Readme();
         try (Scanner scanner = new Scanner(System.in)) {
 
             // Read the title.
@@ -57,19 +55,19 @@ public class Problem1 {
                     " with two blank lines at the end.");
             List<String> requirements = getNextLinesUntilTwoBlanks(scanner);
             readme.setRequirements(requirements);
-
-            System.out.print("What would you like to name the file? "); 
-            String filename = scanner.nextLine().strip(); 
+            
+            System.out.println("Enter a filename: ");
+            String filename = scanner.nextLine().strip();
             readme.setFilename(filename);
 
             // Read the command to run the project.
             System.out.println("Type the command to run the project: ");
             String command = scanner.nextLine().strip();
             readme.setCommand(command);
-        } 
-        
 
-        File readmeFile = new File(readme.getFilename()); 
+        }
+
+        File readmeFile = new File("Readme.getFilename");
         try (PrintWriter printWriter = new PrintWriter(readmeFile)) {
             printWriter.print(readme);
         }
